@@ -2,17 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://blog.ntfy.sh/</loc>
-         <lastmod>2023-12-07</lastmod>
+         <lastmod>2026-12-16</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
          <loc>https://blog.ntfy.sh/2023/12/06/138-lines-of-code/</loc>
-         <lastmod>2023-12-07</lastmod>
+         <lastmod>2026-12-16</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://blog.ntfy.sh/2026/12/16/abuse-cross-site-publishing/</loc>
+         <lastmod>2026-12-16</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://blog.ntfy.sh/archive/2026/</loc>
+         <lastmod>2026-12-16</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
          <loc>https://blog.ntfy.sh/archive/2023/</loc>
-         <lastmod>2023-12-07</lastmod>
+         <lastmod>2026-12-16</lastmod>
          <changefreq>daily</changefreq>
     </url>
 </urlset>
